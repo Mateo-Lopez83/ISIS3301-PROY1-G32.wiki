@@ -85,7 +85,7 @@ Dado que durante la realización de esta etapa del proyecto se evidenció un muy
 | Estudiante 2  | 33.3         |4-5        |
 | Estudiante 3  | 33.3         |4-5        |
 ### Uso de ChatGPT y otras herramientas de IA Generativa en el proyecto:
-
+Se utilizaron herramientas de Inteliencia Artificial Generativa para resumir la documentación de distintas librerías utilizadas en distintos pasos de la realización del proyecto, como NLTK, spaCy, TQDM, y los distintos módulos de SciKit Learn para los modelos de predicción utilizados. También se utilizó como una herramienta para mejorar la redacción en algunas secciones del documento, y generar el formato de las tablas de Markdown usadas en ambos el documento y la Wiki
 
 
 # Vídeo explicativo del proyecto realizado y los resultados obtenidos:
