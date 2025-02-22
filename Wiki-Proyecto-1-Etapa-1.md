@@ -84,6 +84,9 @@ Dado que durante la realización de esta etapa del proyecto se evidenció un muy
 | Estudiante 1  | 33.3         |4-5        |
 | Estudiante 2  | 33.3         |4-5        |
 | Estudiante 3  | 33.3         |4-5        |
+### Uso de ChatGPT y otras herramientas de IA Generativa en el proyecto:
+
+
 
 # Vídeo explicativo del proyecto realizado y los resultados obtenidos:
 El enlace al vídeo se encuentra [aquí](https://youtu.be/upe35ljt9-Q?si=DbPqtVuhbM93OoM_). Alternativamente, se puede hacer click a la siguiente imagen:
