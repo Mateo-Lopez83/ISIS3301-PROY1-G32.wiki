@@ -30,7 +30,7 @@ En esta sección se encuentran las siguientes etapas que fueron realizadas:
 
 ## Sección 3: Modelado y evaluación 
 *El código y análisis generados para el desarrollo de este proyecto se encuentran en el [notebook de Jupyter](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32/blob/main/Etapa1%20copy.ipynb) en la sección denominada "Sección 3: Modelado y evaluación"*
-En esta etapa del proceso se probó realizar 8 modelos diferentes de clasificación predictiva, usando los mismos datos de entrenamiento para poder comparar las métricas, especialmente recall, precisión y F1-score. Los modelos realizados, junto con la asignación de cada estudiante, son los siguientes:
+En esta etapa del proceso se probó realizar 8 modelos diferentes de clasificación predictiva, usando los mismos datos de entrenamiento para poder comparar las métricas de calidad, recall, precisión y F1-score, justificando también la atención especial que se le dio a recall. Los modelos realizados, junto con la asignación de cada estudiante, son los siguientes:
 - Random Forest Classifier (estudiante 1)
 - Gradient Boosting Classifier (estudiante 2)
 - K-Neighbors Classifier (estudiante 3)
@@ -40,21 +40,42 @@ En esta etapa del proceso se probó realizar 8 modelos diferentes de clasificaci
 - Light Gradient Boosting Machine Classifier - LGBMC (estudiante 2)
 - Cat Boost Classfier (estudiante 3)
 
-El análisis y selección de los mejores modelos basado en los resultados de predicción obtenidos por los modelos se encuentran también en el jupyter notebook, en la sección denominada "Sección 4: Resultados"
-## Sección 5: Distribución de tareas en el grupo
- Estudiante 1: María Alejandra Pinzón Roncancio - 202213956
+## Sección 4: Resultados
+El análisis y conslusiones sobre los resultados obtenidos por los modelos probados se encuentran también en el [notebook de Jupyter](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32/blob/main/Etapa1%20copy.ipynb), en la sección denominada "Sección 4: Resultados". En esta sección se realizan los siguientes pasos, los cuales son de gran importancia para completar el desarrollo de la tarea de analítica y clasificación de textos:
+- Análisis y comparación de los 8 modelos realizados, priorizando diferentes métricas dadas las necesidades del negocio (clasificación de noticias falsas)
+- Selección y justificación de los mejores 3 modelos dado el análisis previo, además del análisis de las matrices de confusión de la predicción de estos modelos sobre el 20% de los datos de entrenamiento que no fueron utilizados para entrenar el modelo 
+- Justificación de los hiperparametros utilizados en los modelos para optimizar su desempeño
+- Análisis de las palabras clave más importantes según los modelos seleccionados
 
- Estudiante 2: Mateo Lopez - 202220119
+Finalmente, se encuentra el código utilizado para realizar la predicción de las clasificaciones de los artículos del archivo de prueba 'fake_news_test.csv', cuyo resultado se encuentra en el archivo llamado 'particion_prueba_estudiantes.csv'. Esta predicción se realizó con el modelo que consideramos tiene los mejores resultados: Random Forest Classifier 
+
+
+## Sección 5: Trabajo en equipo
+Estudiante 1: María Alejandra Pinzón Roncancio - 202213956
+
+Estudiante 2: Mateo Lopez - 202220119
 
 Estudiante 3: Ignacio Chaparro - 202220577
-| Tarea                                      | Estudiante 1 | Estudiante 2 | Estudiante 3 |
-|--------------------------------------------|-------------|-------------|-------------|
-| Investigación del contexto                 | SI          | NO          | NO          |
-| Definición de objetivos                    | SI          | NO          | NO          |
-| Canvas de Aprendizaje Automático           | SI          | NO          | NO          |
-| Perfilamiento y preparación de datos       | NO          | SI          | NO          |
-| Desarrollo de modelos                      | SI          | SI          | SI          |
-| Análisis de resultados                     | SI          | SI          | SI          |
-| Análisis comparativo de modelos            | NO          | NO          | SI          |
-| Preparación de presentación y video        | NO          | NO          | SI          |
-| Documentación de la entrega                | SI          | SI          | SI          |
+
+### Distribución de tareas
+| Tarea                               | Estudiante 1 | Estudiante 2 | Estudiante 3 |
+|-------------------------------------|-------------|-------------|-------------|
+| Canvas de Aprendizaje Automático   | ✓           |           |          |
+| Perfilamiento y preparación de datos |           | ✓           |           |
+| Busqueda e implementación de distintos modelos             | ✓           | ✓           | ✓           |
+| Desarrollo del analisis cuantitativo y cualitativo de Random Forest              | ✓           |            |            |
+| Desarrollo del analisis cuantitativo y cualitativo de CatBoost              |            |    ✓        |            |
+| Desarrollo del analisis cuantitativo y cualitativo de LightGBM              |            |            |   ✓         |
+| Análisis de resultados             | ✓           | ✓           | ✓           |
+| Análisis comparativo de modelos    |           |           | ✓           |
+| Preparación de presentación y video |          |           | ✓           |
+| Documentación de la entrega en el notebook       | ✓           | ✓           | ✓           |
+
+### Distribución de puntos
+Dado que durante la realización de esta etapa del proyecto se evidenció un muy buen trabajo en equipo, donde cada integrante trabajó de manera diligente, en un marco de tiempo razonable, y estuvo atento al desempeño de los otros integrantes, cada uno obtiene una parte equitativa de los 100 puntos que se deben asignar, siendo así la distribución:
+| Estudiante     | Puntaje     | 
+|----------------|-------------|
+| Estudiante 1  | 33.3         |
+| Estudiante 2  | 33.3         |
+| Estudiante 3  | 33.3         |
+
