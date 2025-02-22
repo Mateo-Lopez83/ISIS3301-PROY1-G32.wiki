@@ -85,3 +85,6 @@ Dado que durante la realización de esta etapa del proyecto se evidenció un muy
 | Estudiante 2  | 33.3         |
 | Estudiante 3  | 33.3         |
 
+# Vídeo explicativo del proyecto realizado y los resultados obtenidos:
+El enlace al vídeo se encuentra [aquí](https://youtu.be/upe35ljt9-Q?si=DbPqtVuhbM93OoM_). Alternativamente, se puede hacer click a la siguiente imagen:
+[![Video Proyecto Etapa 1](https://github.com/user-attachments/assets/feba0fd6-6532-4b8d-a203-0beb2e1f69e5)](https://youtu.be/upe35ljt9-Q?si=DbPqtVuhbM93OoM_ "Click para ver el vídeo")
