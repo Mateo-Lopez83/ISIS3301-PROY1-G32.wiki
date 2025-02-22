@@ -77,13 +77,13 @@ A lo largo del desarrollo del la etapa 1 del proyecto, se realizaron exitosament
 1. *Reunión de lanzamiento* y planeación (16 de febrero de 2025): Se definieron los roles y la distribución preliminar de las tareas
 2. *Reunión de seguimiento* (19 de febrero de 2025): Se revisó la distribución de tareas, y se revisó los avances que se tenían hasta el momento para compararlos con la información nueva que se había obtenido durante la primera clase magistral de la semana
 3. *Reunión de finalización* (22 de febrero de 2025): Se revisó la totalidad de la entrega, asegurandose de que todos los entregables estuvieran completos y que se siguieran las instrucciones del enunciado en su totalidad. Se hizo una reflexión verbal sobre el desempeño del equipo y de la eficiencia de la metodología de trabajo en equipo usada para completar el proyecto.
-### Distribución de puntos
-Dado que durante la realización de esta etapa del proyecto se evidenció un muy buen trabajo en equipo, donde cada integrante trabajó de manera diligente, en un marco de tiempo razonable, y estuvo atento al desempeño de los otros integrantes, cada uno obtiene una parte equitativa de los 100 puntos que se deben asignar, siendo así la distribución:
-| Estudiante     | Puntaje     | 
-|----------------|-------------|
-| Estudiante 1  | 33.3         |
-| Estudiante 2  | 33.3         |
-| Estudiante 3  | 33.3         |
+### Distribución de puntos y horas de trabajo
+Dado que durante la realización de esta etapa del proyecto se evidenció un muy buen trabajo en equipo, donde cada integrante trabajó de manera diligente, en un marco de tiempo razonable, y estuvo atento al desempeño de los otros integrantes, cada uno obtiene una parte equitativa de los 100 puntos que se deben asignar. En la misma tabla también se cuantifican las horas aproximadas que cada uno de los integrantes usó para realizar sus tareas:
+| Estudiante     | Puntaje     | Horas usadas| 
+|----------------|-------------|-------------|
+| Estudiante 1  | 33.3         |4-5        |
+| Estudiante 2  | 33.3         |4-5        |
+| Estudiante 3  | 33.3         |4-5        |
 
 # Vídeo explicativo del proyecto realizado y los resultados obtenidos:
 El enlace al vídeo se encuentra [aquí](https://youtu.be/upe35ljt9-Q?si=DbPqtVuhbM93OoM_). Alternativamente, se puede hacer click a la siguiente imagen:
