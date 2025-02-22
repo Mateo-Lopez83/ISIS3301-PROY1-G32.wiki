@@ -47,7 +47,7 @@ El análisis y conslusiones sobre los resultados obtenidos por los modelos proba
 - Justificación de los hiperparametros utilizados en los modelos para optimizar su desempeño
 - Análisis de las palabras clave más importantes según los modelos seleccionados
 
-Finalmente, se encuentra el código utilizado para realizar la predicción de las clasificaciones de los artículos del archivo de prueba 'fake_news_test.csv', cuyo resultado se encuentra en el archivo llamado 'particion_prueba_estudiantes.csv'. Esta predicción se realizó con el modelo que consideramos tiene los mejores resultados: Random Forest Classifier 
+Finalmente, se encuentra el código utilizado para realizar la predicción de las clasificaciones de los artículos del archivo de prueba 'fake_news_test.csv', cuyo resultado se encuentra en el archivo llamado 'particion_prueba_estudiantes.csv'. Esta predicción se realizó con el modelo que consideramos tiene los mejores resultados: **Random Forest Classifier**
 
 
 ## Sección 5: Trabajo en equipo
