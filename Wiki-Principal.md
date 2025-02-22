@@ -72,6 +72,11 @@ No se asignaron los arquetipos de roles sugeridos en la descripción del proyect
 | Preparación de presentación y video |          |           | ✓           |
 | Documentación de la entrega en el notebook       | ✓           | ✓           | ✓           |
 
+### Reuniones realizadas:
+A lo largo del desarrollo del la etapa 1 del proyecto, se realizaron exitosamente 3 reuniones entre los integrantes del equipo:
+1. *Reunión de lanzamiento* y planeación (16 de febrero de 2025): Se definieron los roles y la distribución preliminar de las tareas
+2. *Reunión de seguimiento* (19 de febrero de 2025): Se revisó la distribución de tareas, y se revisó los avances que se tenían hasta el momento para compararlos con la información nueva que se había obtenido durante la primera clase magistral de la semana
+3. *Reunión de finalización* (22 de febrero de 2025): Se revisó la totalidad de la entrega, asegurandose de que todos los entregables estuvieran completos y que se siguieran las instrucciones del enunciado en su totalidad. Se hizo una reflexión verbal sobre el desempeño del equipo y de la eficiencia de la metodología de trabajo en equipo usada para completar el proyecto.
 ### Distribución de puntos
 Dado que durante la realización de esta etapa del proyecto se evidenció un muy buen trabajo en equipo, donde cada integrante trabajó de manera diligente, en un marco de tiempo razonable, y estuvo atento al desempeño de los otros integrantes, cada uno obtiene una parte equitativa de los 100 puntos que se deben asignar, siendo así la distribución:
 | Estudiante     | Puntaje     | 
