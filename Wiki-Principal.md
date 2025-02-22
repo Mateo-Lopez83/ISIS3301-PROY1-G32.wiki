@@ -1,4 +1,4 @@
-#Descripción de los entregables
+# Descripción de los entregables
 
 ## Distribución de tareas en el grupo
  Estudiante 1: María Alejandra Pinzón Roncancio - 202213956
