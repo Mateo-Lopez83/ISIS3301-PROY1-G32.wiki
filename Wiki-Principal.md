@@ -58,6 +58,7 @@ Estudiante 2: Mateo Lopez - 202220119
 Estudiante 3: Ignacio Chaparro - 202220577
 
 ### Distribución de tareas
+No se asignaron los arquetipos de roles sugeridos en la descripción del proyecto. En cambio, se acordaron tareas y se distribuyeron de manera equitativa entre los 3 estudiantes, siendo esta decisión tomada basándose en las fortalezas de cada uno de los estudiantes:
 | Tarea                               | Estudiante 1 | Estudiante 2 | Estudiante 3 |
 |-------------------------------------|-------------|-------------|-------------|
 | Canvas de Aprendizaje Automático   | ✓           |           |          |
