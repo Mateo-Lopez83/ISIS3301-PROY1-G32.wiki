@@ -1,5 +1,6 @@
 # SECCION 1
 ##  Construccion del Pipeline
+[API Repo(este repositorio)](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32.git)
 
 En esta etapa se automatizó completamente el proceso de preparación de datos, construcción del modelo, evaluación y despliegue mediante una API REST. Para la automatización se empleó un Pipeline con componentes para preprocesamiento de texto (limpieza, tokenización, stopwords y stemming), vectorización TF-IDF, y clasificación con un RandomForestClassifier.
 
@@ -41,6 +42,8 @@ Fuente utilizada: Nubank. (2022). Reentrenamiento automático para modelos de ap
 En el caso del algoritmo Random Forest, el reentrenamiento debe realizarse de forma total, es decir, construyendo nuevamente todos los árboles del bosque a partir del conjunto completo de datos (anteriores y nuevos). Esto se debe a que Random Forest es un modelo basado en el conjunto de árboles de decisión entrenados de manera independiente y en paralelo, donde cada árbol aprende a partir de una muestra aleatoria del conjunto de datos. Una vez entrenados, estos árboles no pueden ser modificados de forma incremental ni adaptarse a nuevos datos de manera individual. Por lo tanto, para que el modelo aproveche adecuadamente los nuevos ejemplos y mantenga su coherencia general, es necesario reiniciar el entrenamiento desde cero con todos los datos disponibles. Esta estrategia garantiza que los nuevos patrones se integren de forma equilibrada en toda la estructura del modelo, mejorando su capacidad de generalización sin introducir sesgos hacia los datos más recientes.
 
 # SECCION 2 Desarrollo de la Aplicación y Justificación
+
+[Frontend Repo](https://github.com/ignchap27/ISIS3301-PROY1-G32-FRONT.git)
 
 ## 2.1 Descripción del Usuario y Rol Organizacional
 
