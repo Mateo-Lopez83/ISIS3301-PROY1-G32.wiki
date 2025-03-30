@@ -68,7 +68,7 @@ Esta herramienta apoya de manera directa los procesos editoriales y de producci�
 
 La existencia de esta aplicación tiene una relevancia significativa para los roles mencionados, ya que les permite mantener altos estándares de calidad y precisión en su trabajo diario. Al ofrecer mecanismos confiables para verificar la autenticidad de la información base utilizada en investigaciones periodísticas o en la generación de contenidos digitales, se reduce considerablemente el riesgo de difundir noticias falsas o imprecisas. Además, gracias al endpoint /retrain, se garantiza que la aplicación permanezca actualizada constantemente, adaptándose al entorno cambiante y mejorando su eficacia predictiva de forma continua. Por último, al automatizar tareas rutinarias de verificación, los usuarios pueden dedicar mayor tiempo a labores más estratégicas, como el análisis profundo, la redacción informada y la supervisión crítica del contenido producido.
 
-# 2.2 
+## 2.2 
 
 
 ### Entendimiento del Despliegue de la Aplicación
@@ -96,7 +96,7 @@ Esta aplicación podrá integrarse a flujos de trabajo previemnte establecidos e
 
 # SECCION 3. Resultados
 
-link del video: https://youtu.be/C7Bm5NPUvjo
+link del video que explica el funcionamiento, modo de uso, impacto en colombia: https://youtu.be/C7Bm5NPUvjo
 
 # SECCION 4. Trabajo en Equipo
 
