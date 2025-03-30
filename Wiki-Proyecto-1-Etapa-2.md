@@ -1,5 +1,9 @@
+
+
 notebook donde se documentó todo el proceso: 
-# SECCION 1 [Notebook](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32/blob/main/Etapa2.ipynb)
+[Notebook](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32/blob/main/Etapa2.ipynb)
+
+# SECCION 1 Proceso de automatización del proceso de preparación de datos, construcción del modelo, persistencia del modelo y acceso por medio de API
 
 ##  Construccion del Pipeline
 [API Repo(este repositorio)](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32.git)
