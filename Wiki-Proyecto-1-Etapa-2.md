@@ -1,5 +1,5 @@
 notebook donde se documentó todo el proceso: 
-# SECCION 1 [Notebook](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32.git/Etapa2.ipnby)
+# SECCION 1 [Notebook](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32/blob/main/Etapa2.ipynb)
 
 ##  Construccion del Pipeline
 [API Repo(este repositorio)](https://github.com/Mateo-Lopez83/ISIS3301-PROY1-G32.git)
